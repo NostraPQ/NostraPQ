@@ -18,7 +18,7 @@ The testnet comes before anything else. Testnet coins are worth nothing.
 | Miner | In progress |
 | EVM support and a bridge | Planned for later |
 
-Repositories appear here as each part works. The wallet, and everything else that safely can be, will be open source.
+Code arrives here with the testnet. Follow along at nostra.sh. The wallet, and everything else that safely can be, will be open source.
 
 ## What we say out loud
 
