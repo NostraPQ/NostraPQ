@@ -2,33 +2,47 @@
 
 # Nostra
 
-Nostra is a layer 1, proof-of-work blockchain being built to resist quantum computers. Anyone will be able to mine it. Every payment will need two signatures built on different maths, **ML-DSA-65** and **SLH-DSA-SHA2-128s**, and both must be valid.
+Nostra is a post-quantum, proof-of-work layer 1 blockchain. Anyone can mine it. Every payment needs two signatures built on different maths, **ML-DSA-65** and **SLH-DSA-SHA2-128s**, and both must be valid.
 
 Addresses and ids start with `0x`, but Nostra isn't EVM. MetaMask and other Ethereum wallets can't use it, because they can't make post-quantum signatures.
 
 ## Where things stand
 
-The testnet comes before anything else. Testnet coins are worth nothing.
+The public testnet is live, and a public rehearsal of the mainnet is open. Coins on both are test coins with no value.
 
 | Part | State |
 |---|---|
-| Blockchain node | Testnet, in progress |
-| Wallet, with free test coins | In progress |
-| Explorer | In progress |
-| Miner | In progress |
-| EVM support and a bridge | Planned for later |
+| Node and miner | Live on the testnet. The mainnet rehearsal runs the mainnet's rules: [nostra.sh/rehearsal](https://nostra.sh/rehearsal) |
+| The post-quantum wallet | Live: [wallet.nostra.sh](https://wallet.nostra.sh) |
+| Explorer | Live: [explorer.nostra.sh](https://explorer.nostra.sh) |
+| Faucet, free test coins | Live, testnet only: [faucet.nostra.sh](https://faucet.nostra.sh) |
+| Mainnet | Next week, with the bridge closed |
+| Bridge from $NOSTRA (Robinhood Chain) | One way. Opens after an outside review of the lock contract and the claim service |
 
-Code arrives here with the testnet. Follow along at nostra.sh. The wallet, and everything else that safely can be, will be open source.
+## Code
+
+| Repository | What it is |
+|---|---|
+| [nostra-chain](https://github.com/NostraPQ/nostra-chain) | The node, the miner and the command-line wallet. Its tests run on every change. |
+| [nostra-wallet](https://github.com/NostraPQ/nostra-wallet) | The post-quantum wallet for the web and the desktop. |
+| [nostra-proof](https://github.com/NostraPQ/nostra-proof) | Flip one bit in either signature and watch the payment get refused. |
+| [two-signatures](https://github.com/NostraPQ/two-signatures) | Why every payment carries two post-quantum signatures. |
 
 ## What we say out loud
 
 - Nobody outside the team has checked the code yet. There's no audit.
 - With few miners, someone could rent enough computing power to rewrite recent blocks.
-- Connections between nodes aren't post-quantum in this version.
+- Nodes talk to each other without encryption in this version.
 - A serious break of SHA-256 would hurt this blockchain, as it would most others.
+
+## Security
+
+Found a security bug? Report it privately, with **Report a vulnerability** on [nostra-chain](https://github.com/NostraPQ/nostra-chain/security) or at help@nostra.sh. Confirmed bugs are rewarded: see [nostra.sh/season](https://nostra.sh/season).
 
 ## Links
 
 - Website: [nostra.sh](https://nostra.sh)
+- Docs: [docs.nostra.sh](https://docs.nostra.sh)
+- $NOSTRA and the Nostra coin: [nostra.sh/coin](https://nostra.sh/coin)
 - X: [@NostraPQ](https://x.com/NostraPQ)
 - Contact: help@nostra.sh
