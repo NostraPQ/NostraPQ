@@ -27,6 +27,7 @@ The public testnet is live, and a public rehearsal of the mainnet is open. Coins
 | [nostra-wallet](https://github.com/NostraPQ/nostra-wallet) | The post-quantum wallet for the web and the desktop. |
 | [nostra-proof](https://github.com/NostraPQ/nostra-proof) | Flip one bit in either signature and watch the payment get refused. |
 | [two-signatures](https://github.com/NostraPQ/two-signatures) | Why every payment carries two post-quantum signatures. |
+| [nostra-verifier](https://github.com/NostraPQ/nostra-verifier) | A second implementation of the rules, in Rust. It re-checks every block and both signatures, and compares with the node. |
 
 ## What we say out loud
 
