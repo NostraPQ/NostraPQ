@@ -1,4 +1,4 @@
-<p align="center"><img src="github-header.png" alt="Nostra: open-source tools for a post-quantum, proof-of-work blockchain" width="100%"></p>
+<p align="center"><img src="github-header.png" alt="Nostra: a post-quantum, proof-of-work blockchain" width="100%"></p>
 
 # Nostra
 
@@ -8,16 +8,16 @@ Addresses and ids start with `0x`, but Nostra isn't EVM. MetaMask and other Ethe
 
 ## Where things stand
 
-The public testnet is live, and a public rehearsal of the mainnet is open. Coins on both are test coins with no value.
+The mainnet is live, and the bridge is closed. The public testnet keeps running for Season 1, with test coins that have no value.
 
 | Part | State |
 |---|---|
-| Node and miner | Live on the testnet. The mainnet rehearsal runs the mainnet's rules: [nostra.sh/rehearsal](https://nostra.sh/rehearsal) |
+| Mainnet | Live: [nostra.sh/mainnet](https://nostra.sh/mainnet) |
+| Node and miner | Live on the mainnet and the testnet |
 | The post-quantum wallet | Live: [wallet.nostra.sh](https://wallet.nostra.sh) |
-| Explorer | Live: [explorer.nostra.sh](https://explorer.nostra.sh) |
+| Explorer | Mainnet: [explorer.nostra.sh](https://explorer.nostra.sh). Testnet: [testnet.nostra.sh](https://testnet.nostra.sh) |
 | Faucet, free test coins | Live, testnet only: [faucet.nostra.sh](https://faucet.nostra.sh) |
-| Mainnet | In the next 24 hours, with the bridge closed. Its code and all its tests: [nostra-chain](https://github.com/NostraPQ/nostra-chain) |
-| Bridge from $NOSTRA (Robinhood Chain) | One way. Opens after an outside review of the lock contract and the claim service |
+| Bridge from $NOSTRA (Robinhood Chain) | Closed, with no date yet. One way. It opens after an outside review of the lock contract and the claim service, and a mainnet upgrade that every node installs |
 
 ## Code
 
@@ -33,7 +33,7 @@ The public testnet is live, and a public rehearsal of the mainnet is open. Coins
 
 - Nobody outside the team has checked the code yet. There's no audit.
 - The mainnet starts with few miners, so someone could rent enough computing power to rewrite recent blocks. Wait for 100 confirmations.
-- Links between nodes are encrypted from version 1.0.0, the mainnet's. Links to older testnet nodes are not.
+- Links between nodes are encrypted when both run version 1.0.0 or later. Links to older testnet nodes are not.
 - A serious break of SHA-256 would hurt this blockchain, as it would most others.
 
 ## Security
