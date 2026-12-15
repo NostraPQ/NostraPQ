@@ -32,7 +32,7 @@ The mainnet is live, and the bridge is closed. The public testnet keeps running 
 ## What we say out loud
 
 - Nobody outside the team has checked the code yet. There's no audit.
-- The mainnet starts with few miners, so someone could rent enough computing power to rewrite recent blocks. Wait for 100 confirmations.
+- The mainnet started with few miners, so someone could rent enough computing power to rewrite recent blocks. Wait for 100 confirmations.
 - Links between nodes are encrypted when both run version 1.0.0 or later. Links to older testnet nodes are not.
 - A serious break of SHA-256 would hurt this blockchain, as it would most others.
 
