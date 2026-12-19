@@ -13,9 +13,9 @@ The mainnet is live, and so is the bridge, both ways. Node 1.2.0 is out. The pub
 | Part | State |
 |---|---|
 | Mainnet | Live: [nostra.sh/mainnet](https://nostra.sh/mainnet) |
-| Node and miner | Live, version 1.2.0: [releases](https://github.com/NostraPQ/nostra-chain/releases). Mining moves from scrypt to RandomX at mainnet block 17,180 |
+| Node and miner | Live, version 1.2.1 (update with `nostra update`): [releases](https://github.com/NostraPQ/nostra-chain/releases). Mining moves from scrypt to RandomX at mainnet block 17,180 |
 | The post-quantum wallet | Live: [wallet.nostra.sh](https://wallet.nostra.sh) |
-| Bridge | Live since 18 Dec 2026, both ways: [bridge.nostra.sh](https://bridge.nostra.sh/). 2 $NOSTRA (Robinhood Chain) = 1 NOSTRA (mainnet). Every payout needs 6 of 8 signer keys. Until the 1.2.0 bridge rule opens, the coins for the way in come from a small team account. It opens once 80% of the newest 360 blocks come from 1.2.0 miners, and then the 500 million reserve pays the way in |
+| Bridge | Live since 18 Dec 2026, both ways: [bridge.nostra.sh](https://bridge.nostra.sh/). 2 $NOSTRA (Robinhood Chain) = 1 NOSTRA (mainnet). Every payout needs 6 of 8 signer keys. Since block 7,393 (19 Dec 2026) the 500 million reserve pays the way in: 100 to 1,000,000 $NOSTRA per lock, no fee on the way in, paid after a 30-block wait |
 | Explorer | Mainnet: [explorer.nostra.sh](https://explorer.nostra.sh). Testnet: [testnet.nostra.sh](https://testnet.nostra.sh) |
 | Faucet, free test coins | Live, testnet only: [faucet.nostra.sh](https://faucet.nostra.sh) |
 
@@ -36,7 +36,7 @@ The bridge's code will be open source here too.
 ## What we say out loud
 
 - Nobody outside the team has checked the chain's code yet.
-- The team runs all 8 bridge signer keys on its own servers for now. Use small amounts.
+- The team runs all 8 bridge signer keys on its own servers for now.
 - The mainnet is young, so someone could rent enough computing power to rewrite recent blocks. Wait for 100 confirmations.
 - Links between nodes are encrypted with post-quantum keys when both run version 1.0.0 or later.
 - A serious break of SHA-256 would hurt this blockchain, as it would most others.
